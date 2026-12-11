@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "updated": "2026-12-11",
+  "products": {
+    "ox_target": {
+      "name": "DisDev OX - Target",
+      "latest": "1.2.0",
+      "date": "2026-12-11",
+      "download": "https://github.com/Skyrise-Off/disdev-ox-target/releases/latest",
+      "notes": {
+        "en": "Proximity prompts with E / F keys, 23 languages.",
+        "fr": "Invites de proximité avec les touches E / F, 23 langues."
+      }
+    }
+  }
+}
