@@ -6,6 +6,6 @@ Latest version of each DisDev FiveM script, read by the scripts to tell server o
 - Scripts only **read** this file. They send nothing: no server name, no players, no licence.
 - Server owners can turn the check off in game (`/disdev`) or with the script's setting.
 
-Support: https://discord.gg/DrSNm7w7tP
+Questions: open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP). Our free scripts can be supported on [Patreon](https://www.patreon.com/disdevoff) (optional).
 
 DisDev is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
