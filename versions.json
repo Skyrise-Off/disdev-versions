@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "products": {
     "ox_target": {
       "name": "DisDev OX - Target",
@@ -10,6 +10,36 @@
       "notes": {
         "en": "Proximity prompts with E / F keys, 23 languages.",
         "fr": "Invites de proximité avec les touches E / F, 23 langues."
+      }
+    },
+    "disdev_vehicles": {
+      "name": "DisDev Vehicles",
+      "latest": "1.1.0",
+      "date": "2026-12-18",
+      "download": "https://github.com/Skyrise-Off/disdev-vehicles/releases/latest",
+      "notes": {
+        "en": "Mileage, seatbelt, cruise control, indicators, electric charging stations, plate change, realistic pumps and chargers. Installs with one ensure line.",
+        "fr": "Kilométrage, ceinture, régulateur, clignotants, bornes de recharge électrique, changement de plaque, pompes et bornes réalistes. Une seule ligne ensure pour l'installer."
+      }
+    },
+    "disdev-ipl": {
+      "name": "DisDev IPL",
+      "latest": "1.1.0",
+      "date": "2026-12-18",
+      "download": "https://github.com/Skyrise-Off/disdev-ipl/releases/latest",
+      "notes": {
+        "en": "In-game photos of every place in the /ipl menu, Pillbox Hill Medical Center fixed, world states now switch on from the menu.",
+        "fr": "Photos du jeu pour chaque lieu du menu /ipl, Pillbox Hill Medical Center corrigé, les états du monde s'activent depuis le menu."
+      }
+    },
+    "disdev-gta5-minigames": {
+      "name": "DisDev GTA5 Minigames",
+      "latest": "2.3.0",
+      "date": "2026-12-16",
+      "download": "https://github.com/Skyrise-Off/disdev-gta5-minigames/releases/latest",
+      "notes": {
+        "en": "Options to hide the HUD and lock the inventory during a minigame, key hints in the 13 GTA V languages.",
+        "fr": "Options pour masquer le HUD et verrouiller l'inventaire pendant un mini-jeu, indications de touches dans les 13 langues de GTA V."
       }
     }
   }
